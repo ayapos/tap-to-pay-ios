@@ -6,8 +6,37 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		AE572BA42F04827800F655FE /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE572BA32F04827800F655FE /* Constants.swift */; };
+		AE572BA62F04834500F655FE /* KeychainManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE572BA52F04834500F655FE /* KeychainManager.swift */; };
+		AE572BA82F0483AA00F655FE /* Employee.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE572BA72F0483AA00F655FE /* Employee.swift */; };
+		AE572BAA2F0483ED00F655FE /* Payment.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE572BA92F0483ED00F655FE /* Payment.swift */; };
+		AE572BAC2F04842400F655FE /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE572BAB2F04842400F655FE /* APIService.swift */; };
+		AE572BAE2F04846D00F655FE /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE572BAD2F04846D00F655FE /* LoginView.swift */; };
+		AE572BB02F0484CC00F655FE /* AmountInputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE572BAF2F0484CC00F655FE /* AmountInputView.swift */; };
+		AE572BB22F04859F00F655FE /* TapToPayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE572BB12F04859F00F655FE /* TapToPayView.swift */; };
+		AE572BB42F04862900F655FE /* PaymentResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE572BB32F04862900F655FE /* PaymentResultView.swift */; };
+		AEE9CFBA2F05CFED0020AE5C /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEE9CFB92F05CFDB0020AE5C /* HistoryView.swift */; };
+		AEE9CFBC2F05F0E50020AE5C /* DailyReport.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEE9CFBB2F05F0D30020AE5C /* DailyReport.swift */; };
+		AEE9CFBE2F05F1DA0020AE5C /* ReportTodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEE9CFBD2F05F1C60020AE5C /* ReportTodayView.swift */; };
+		AEE9CFC52F05F8E30020AE5C /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AEE9CFC42F05F8E30020AE5C /* Launch Screen.storyboard */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		AE572B8D2F047F5E00F655FE /* AyaTap.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AyaTap.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AE572BA32F04827800F655FE /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		AE572BA52F04834500F655FE /* KeychainManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainManager.swift; sourceTree = "<group>"; };
+		AE572BA72F0483AA00F655FE /* Employee.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Employee.swift; sourceTree = "<group>"; };
+		AE572BA92F0483ED00F655FE /* Payment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Payment.swift; sourceTree = "<group>"; };
+		AE572BAB2F04842400F655FE /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
+		AE572BAD2F04846D00F655FE /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		AE572BAF2F0484CC00F655FE /* AmountInputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmountInputView.swift; sourceTree = "<group>"; };
+		AE572BB12F04859F00F655FE /* TapToPayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TapToPayView.swift; sourceTree = "<group>"; };
+		AE572BB32F04862900F655FE /* PaymentResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaymentResultView.swift; sourceTree = "<group>"; };
+		AEE9CFB92F05CFDB0020AE5C /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		AEE9CFBB2F05F0D30020AE5C /* DailyReport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyReport.swift; sourceTree = "<group>"; };
+		AEE9CFBD2F05F1C60020AE5C /* ReportTodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportTodayView.swift; sourceTree = "<group>"; };
+		AEE9CFC42F05F8E30020AE5C /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +61,11 @@
 		AE572B842F047F5E00F655FE = {
 			isa = PBXGroup;
 			children = (
+				AEE9CFC42F05F8E30020AE5C /* Launch Screen.storyboard */,
+				AE572BA12F04812000F655FE /* Models */,
+				AE572B9F2F0480EB00F655FE /* Views */,
+				AE572BA02F04810800F655FE /* Services */,
+				AE572BA22F04812D00F655FE /* Utils */,
 				AE572B8F2F047F5E00F655FE /* AyaTap */,
 				AE572B8E2F047F5E00F655FE /* Products */,
 			);
@@ -43,6 +77,46 @@
 				AE572B8D2F047F5E00F655FE /* AyaTap.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		AE572B9F2F0480EB00F655FE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AEE9CFBD2F05F1C60020AE5C /* ReportTodayView.swift */,
+				AEE9CFB92F05CFDB0020AE5C /* HistoryView.swift */,
+				AE572BAD2F04846D00F655FE /* LoginView.swift */,
+				AE572BAF2F0484CC00F655FE /* AmountInputView.swift */,
+				AE572BB12F04859F00F655FE /* TapToPayView.swift */,
+				AE572BB32F04862900F655FE /* PaymentResultView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AE572BA02F04810800F655FE /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AE572BA52F04834500F655FE /* KeychainManager.swift */,
+				AE572BAB2F04842400F655FE /* APIService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AE572BA12F04812000F655FE /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AEE9CFBB2F05F0D30020AE5C /* DailyReport.swift */,
+				AE572BA72F0483AA00F655FE /* Employee.swift */,
+				AE572BA92F0483ED00F655FE /* Payment.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AE572BA22F04812D00F655FE /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				AE572BA32F04827800F655FE /* Constants.swift */,
+			);
+			path = Utils;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -109,6 +183,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AEE9CFC52F05F8E30020AE5C /* Launch Screen.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +194,18 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AE572BB22F04859F00F655FE /* TapToPayView.swift in Sources */,
+				AEE9CFBA2F05CFED0020AE5C /* HistoryView.swift in Sources */,
+				AE572BB42F04862900F655FE /* PaymentResultView.swift in Sources */,
+				AE572BAC2F04842400F655FE /* APIService.swift in Sources */,
+				AE572BA42F04827800F655FE /* Constants.swift in Sources */,
+				AE572BA82F0483AA00F655FE /* Employee.swift in Sources */,
+				AEE9CFBE2F05F1DA0020AE5C /* ReportTodayView.swift in Sources */,
+				AE572BAA2F0483ED00F655FE /* Payment.swift in Sources */,
+				AE572BB02F0484CC00F655FE /* AmountInputView.swift in Sources */,
+				AEE9CFBC2F05F0E50020AE5C /* DailyReport.swift in Sources */,
+				AE572BAE2F04846D00F655FE /* LoginView.swift in Sources */,
+				AE572BA62F04834500F655FE /* KeychainManager.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -249,6 +336,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
@@ -280,6 +368,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;

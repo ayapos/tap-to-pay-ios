@@ -1,0 +1,16 @@
+# Xcode
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# CocoaPods
+Pods/
+
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+
+# Logs
+*.log
